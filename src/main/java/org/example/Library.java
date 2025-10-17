@@ -6,5 +6,5 @@ public interface Library {
     void rentBookToUser(String bookId, String userId);
     void removeBook(String bookId);
     void removeUser(String userId);
-    void returnBookFromUser(String bookId, String userId);
+    void returnBookFromUser(String bookId);
 }

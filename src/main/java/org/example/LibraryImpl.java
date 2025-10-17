@@ -24,21 +24,21 @@ public class LibraryImpl implements Library {
 
     @Override
     public void rentBookToUser(String bookId, String userId) {
-
+        rentedBooks.put(bookId, userId);
     }
 
     @Override
     public void removeBook(String bookId) {
-
+        books.remove(bookId);
     }
 
     @Override
     public void removeUser(String userId) {
-
+        users.remove(userId);
     }
 
     @Override
-    public void returnBookFromUser(String bookId, String userId) {
-
+    public void returnBookFromUser(String bookId) {
+        rentedBooks.remove(bookId);
     }
 }
